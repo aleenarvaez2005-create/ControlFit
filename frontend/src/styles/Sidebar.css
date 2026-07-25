@@ -1,0 +1,89 @@
+.sidebar {
+  width: 260px;
+  background: #0f172a;
+  color: #e2e8f0;
+  /* Mantiene el sidebar fijo a la altura de la pantalla para que siempre tengas el menú a la vista */
+  height: 100vh;
+  display: flex;
+  flex-direction: column;
+  padding: 24px;
+  box-shadow: 2px 0 10px rgba(0,0,0,0.1);
+  
+  /* CLAVE: Lo hacemos adherible a la ventana */
+  position: sticky;
+  top: 0;
+  left: 0;
+}
+
+.sidebar-container {
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+  justify-content: space-between;
+  flex: 1;
+}
+
+.sidebar-content {
+  display: flex;
+  flex-direction: column;
+}
+
+.logo-container h2 {
+  color: #38bdf8;
+  margin-bottom: 20px;
+  letter-spacing: 1px;
+}
+
+.divider {
+  height: 1px;
+  background: #1e293b;
+  margin-bottom: 30px;
+}
+
+.menu-nav ul {
+  list-style: none;
+  padding: 0;
+}
+
+.menu-nav li {
+  padding: 14px 16px;
+  margin-bottom: 10px;
+  cursor: pointer;
+  border-radius: 10px;
+  transition: all 0.2s ease;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.menu-nav li:hover {
+  background: #1e293b;
+  color: #ffffff;
+}
+
+.menu-nav li.active {
+  background: #38bdf8;
+  color: #0f172a;
+  font-weight: 600;
+}
+
+.sidebar-footer {
+  padding-bottom: 20px;
+  margin-top: auto;
+}
+
+.btn-logout {
+  width: 100%;
+  padding: 12px;
+  background: transparent;
+  border: 1px solid #e11d48;
+  color: #e11d48;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: all 0.3s;
+}
+
+.btn-logout:hover {
+  background: #e11d48;
+  color: white;
+}

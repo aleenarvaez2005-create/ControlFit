@@ -1,0 +1,85 @@
+/* frontend/src/styles/Login.css */
+.login-container {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 100vh;
+    background-color: #f0f2f5;
+    font-family: 'Segoe UI', Roboto, sans-serif;
+}
+
+.login-card {
+    background: white;
+    padding: 4rem; /* Más espacio interno */
+    border-radius: 20px;
+    box-shadow: 0 20px 40px rgba(0, 0, 0, 0.15); /* Sombra más pronunciada */
+    width: 100%;
+    max-width: 450px; /* Contenedor más ancho */
+}
+
+.login-header {
+    text-align: center;
+    margin-bottom: 3rem;
+}
+
+.login-header h1 {
+    color: #0f172a; /* Azul muy oscuro casi negro */
+    margin: 0;
+    font-size: 2.5rem; /* Título más grande */
+    font-weight: 800;
+}
+
+.login-header p {
+    color: #475569; /* Gris oscuro para mayor legibilidad */
+    font-size: 1rem;
+    margin-top: 10px;
+    font-weight: 500;
+}
+
+.linea-decorativa {
+    width: 60px;
+    height: 5px;
+    background: #3498db;
+    margin: 20px auto 0;
+    border-radius: 3px;
+}
+
+.login-form input {
+    width: 100%;
+    padding: 18px; /* Inputs más grandes */
+    margin-bottom: 20px;
+    border: 2px solid #cbd5e1; /* Borde más visible */
+    border-radius: 10px;
+    background: #ffffff;
+    font-size: 1.1rem; /* Letra más grande al escribir */
+    color: #1e293b; /* Color del texto escrito (muy oscuro) */
+    box-sizing: border-box;
+    transition: all 0.3s ease;
+}
+
+.login-form input::placeholder {
+    color: #94a3b8; /* Placeholder un poco más claro para diferenciar */
+}
+
+.login-form input:focus {
+    border-color: #3498db;
+    outline: none;
+    box-shadow: 0 0 0 4px rgba(52, 152, 219, 0.1);
+}
+
+.login-form button {
+    width: 100%;
+    padding: 18px;
+    background: #0f172a; /* Botón oscuro elegante */
+    color: white;
+    border: none;
+    border-radius: 10px;
+    font-size: 1.1rem;
+    font-weight: 700;
+    cursor: pointer;
+    transition: background 0.3s ease;
+}
+
+.login-form button:hover {
+    background: #1e293b;
+}
