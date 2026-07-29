@@ -1,8 +1,0 @@
-[variables]
-NODE_VERSION = "22.13.0"
-
-[phases.install]
-cmds = ["npm install --legacy-peer-deps"]
-
-[phases.build]
-cmds = ["npm run build"] 
